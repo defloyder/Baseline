@@ -1,0 +1,17 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - run: zsh test.sh
+      - name: Build without warnings
+        run: |
+          zsh build.sh 2>&1 | tee build.log
+          ! grep -q 'warning:' build.log
