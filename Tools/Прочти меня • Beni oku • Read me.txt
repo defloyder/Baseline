@@ -1,0 +1,58 @@
+BASELINE — монитор системы в строке меню / menü çubuğunda sistem monitörü / menu bar system monitor
+
+────────────────────────────────────────
+РУССКИЙ
+Нужно: Mac с чипом Apple (M1 и новее), macOS 26 Tahoe или новее.
+
+1. Перетащите Baseline в папку Applications («Программы»).
+2. Откройте Baseline из «Программ». macOS сообщит, что не может проверить приложение: нажмите «Готово».
+3. Откройте Системные настройки → Конфиденциальность и безопасность, прокрутите вниз и рядом с Baseline нажмите «Всё равно открыть».
+Это нужно сделать один раз. Предупреждение появляется, потому что приложение не заверено в Apple.
+Открывайте его, только если доверяете тому, кто вам его прислал.
+
+Нажмите на значок в строке меню, чтобы открыть панель. Язык и вид меняются через шестерёнку внизу.
+Строка сверху объясняет, что тормозит Mac. Нажмите на программу в списке, чтобы закрыть её.
+Плитки можно перетаскивать мышью. Убрать лишние: шестерёнка → «Настроить панель…».
+Кнопка с часами внизу открывает ленту событий, расход батареи и «Перед созвоном».
+В первые три дня Baseline изучает, как ваш Mac работает обычно.
+Baseline один раз спросит про уведомления: они приходят редко, только при настоящей проблеме.
+Если раньше стояла Vitals: настройки перенесутся сами, старую программу завершите и удалите.
+Удалить: шестерёнка → «Завершить Baseline», затем перетащите Baseline из «Программ» в Корзину.
+
+────────────────────────────────────────
+TÜRKÇE
+Gereken: Apple çipli Mac (M1 ve sonrası), macOS 26 Tahoe veya üstü.
+
+1. Baseline'ı Applications (Uygulamalar) klasörüne sürükleyin.
+2. Baseline'ı Uygulamalar'dan açın. macOS uygulamayı doğrulayamadığını söyler: "Bitti"ye tıklayın.
+3. Sistem Ayarları → Gizlilik ve Güvenlik bölümünü açın, aşağı kaydırın ve Baseline'ın yanındaki "Yine de Aç"a tıklayın.
+Bunu yalnızca bir kez yapmanız gerekir. Uyarı, uygulama Apple tarafından onaylanmadığı için çıkar.
+Yalnızca size gönderen kişiye güveniyorsanız açın.
+
+Paneli açmak için menü çubuğundaki simgeye tıklayın. Dil ve görünüm alttaki dişli simgesinden değişir.
+Üstteki satır Mac'i neyin yavaşlattığını açıklar. Kapatmak için listedeki uygulamaya tıklayın.
+Kutuları fareyle sürükleyebilirsiniz. Gizlemek için: dişli → "Paneli düzenle…".
+Alttaki saatli düğme olay geçmişini, pil tüketimini ve "Aramadan önce" ekranını açar.
+İlk üç gün Baseline, Mac'inizin normalde nasıl çalıştığını öğrenir.
+Daha önce Vitals kullandıysanız ayarlar aktarılır; eski uygulamadan çıkıp onu silin.
+Baseline bir kez bildirim izni ister: bildirimler nadirdir, yalnızca gerçek bir sorun olduğunda gelir.
+Silmek için: dişli → "Baseline'dan çık", sonra Baseline'ı Uygulamalar'dan Çöp Sepeti'ne sürükleyin.
+
+────────────────────────────────────────
+ENGLISH
+Requires: a Mac with Apple silicon (M1 or later), macOS 26 Tahoe or later.
+
+1. Drag Baseline into the Applications folder.
+2. Open Baseline from Applications. macOS will say it can't verify the app: click "Done".
+3. Open System Settings → Privacy & Security, scroll down and click "Open Anyway" next to Baseline.
+You only need to do this once. The warning appears because the app is not notarized by Apple.
+Open it only if you trust the person who sent it to you.
+
+Click the menu bar item to open the panel. Language and appearance are under the gear at the bottom.
+The line at the top explains what is slowing your Mac down. Click an app in the list to quit it.
+Drag tiles to rearrange them. To hide some: gear → "Edit panel…".
+The clock button at the bottom opens the event history, battery use and "Before a call".
+For the first three days Baseline learns how your Mac usually works.
+If you used Vitals: settings are carried over; quit and delete the old app.
+Baseline asks about notifications once: they are rare and only come when something is really wrong.
+To remove: gear → "Quit Baseline", then drag Baseline from Applications to the Trash.
